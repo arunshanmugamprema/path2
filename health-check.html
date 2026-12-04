@@ -387,7 +387,7 @@
         var params = new URLSearchParams(window.location.search);
         var ref = params.get("ref") || "";
 
-        var HC_ENDPOINT = "https://script.google.com/macros/s/AKfycbxlUEuKfbXs1FeukJ38nO6aK-SvpDAZ5kSvEcUskIEUWdm5LRXk-Z41ttbj1FAdkRvYuw/exec";
+        var HC_ENDPOINT = "https://jw3mmw4trnvubfxbdgfuhktm5u0xwhfy.lambda-url.us-east-2.on.aws/";
         var hcSession = "hc-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 8);
         var hcDone = false;
         function hcPayload(stage, total, bandTitle, lines) {
